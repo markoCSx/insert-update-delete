@@ -10,13 +10,13 @@
  */
 
 insert into suppliers
-values (6324124, "Valve", "Gabe Newell", "CEO", "Somewhere", "City", "Kanto", 10467, "United Stattes", "999-999-9999", null, null);
+values (6324124, 'Valve', 'Gabe Newell', 'CEO', 'Somewhere', 'City', 'Kanto', 10467, 'United States', '999-999-9999', null, null);
 
 insert into categories
-values (9, "Games", "Physical copies of games", null);
+values (9, 'Games', 'Physical copies of games', null);
 
 insert into products
-values (33324, "Game", 6324124, 9, "1 disc", 59.99, 10, 10, null, false);
+values (33324, 'Game', 6324124, 9, '1 disc', 59.99, 10, 10, null, false);
 
 select products.*, suppliers.CompanyName
 from products join northwind.suppliers on products.SupplierID = suppliers.SupplierID;
